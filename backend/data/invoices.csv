@@ -1,0 +1,49 @@
+number,customer,email,issued,due,amount,status
+1001,Alder Studio,billing@alder.example,2026-10-06,2026-10-20,562.50,paid
+1002,Bluefin Travel,accounts@bluefin.example,2026-10-08,2026-10-22,524.31,unpaid
+1003,Cobalt Foods,finance@cobalt.example,2026-10-08,2026-10-22,"5,547.10",paid
+1004,Delta Print,hello@deltaprint.example,2026-10-10,2026-11-09,122.47,unpaid
+1005,Evergreen Clinic,office@evergreen.example,2026-10-14,2026-10-28,"7,139.84",paid
+1006,Fjord Logistics,ap@fjord.example,2026-10-13,2026-10-27,"2,396.43",paid
+1007,Granite & Sons,info@granite.example,2026-10-17,2026-10-31,793.30,paid
+1008,Harbor Hotel,billing@harbor.example,2026-10-19,2026-11-02,533.10,paid
+1009,Delta Print,hello@deltaprint.example,2026-10-20,2026-11-19,"5,882.18",paid
+1010,Delta Print,hello@deltaprint.example,2026-10-20,2026-11-03,"7,023.26",paid
+1011,Fjord Logistics,ap@fjord.example,2026-10-24,2026-11-23,422.40,paid
+1012,Granite & Sons,info@granite.example,2026-10-24,2026-11-23,"6,127.14",paid
+1013,Bluefin Travel,accounts@bluefin.example,2026-10-28,2026-11-27,"8,290.70",paid
+1014,Harbor Hotel,billing@harbor.example,2026-10-27,2026-11-10,398.81,paid
+1015,Evergreen Clinic,office@evergreen.example,2026-10-31,2026-11-30,"8,514.38",unpaid
+1016,Fjord Logistics,ap@fjord.example,2026-10-31,2026-11-30,510.91,paid
+1017,Delta Print,hello@deltaprint.example,2026-11-03,2026-11-17,"5,172.25",unpaid
+1018,Harbor Hotel,billing@harbor.example,2026-11-03,2026-11-17,"5,211.54",unpaid
+1019,Granite & Sons,info@granite.example,2026-11-07,2026-12-07,"5,354.69",paid
+1020,Granite & Sons,info@granite.example,2026-11-07,2026-11-21,153.76,paid
+1021,Delta Print,hello@deltaprint.example,2026-11-09,2026-12-09,"2,912.00",paid
+1022,Cobalt Foods,finance@cobalt.example,2026-11-11,2026-12-11,"6,938.51",unpaid
+1023,Alder Studio,billing@alder.example,2026-11-13,2026-12-13,"5,183.59",paid
+1024,Granite & Sons,info@granite.example,2026-11-14,2026-11-28,"3,189.04",paid
+1025,Fjord Logistics,ap@fjord.example,2026-11-18,2026-12-02,179.19,paid
+1026,Fjord Logistics,ap@fjord.example,2026-11-19,2026-12-03,"3,180.54",paid
+1027,Evergreen Clinic,office@evergreen.example,2026-11-20,2026-12-20,666.47,unpaid
+1028,Harbor Hotel,billing@harbor.example,2026-11-22,2026-12-22,453.75,paid
+1029,Fjord Logistics,ap@fjord.example,2026-11-25,2026-12-25,672.33,unpaid
+1030,Delta Print,hello@deltaprint.example,2026-11-26,2026-12-26,237.15,unpaid
+1031,Evergreen Clinic,office@evergreen.example,2026-11-28,2026-12-12,"3,737.99",unpaid
+1032,Fjord Logistics,ap@fjord.example,2026-11-28,2026-12-28,879.19,unpaid
+1033,Granite & Sons,info@granite.example,2026-12-02,2026-12-16,"6,427.83",unpaid
+1034,Alder Studio,billing@alder.example,2026-12-01,2026-12-31,663.97,unpaid
+1035,Fjord Logistics,ap@fjord.example,2026-12-04,2027-01-03,522.93,paid
+1036,Harbor Hotel,billing@harbor.example,2026-12-05,2027-01-04,312.87,unpaid
+1037,Fjord Logistics,ap@fjord.example,2026-12-09,2026-12-23,"2,257.28",unpaid
+1038,Delta Print,hello@deltaprint.example,2026-12-09,2026-12-23,"9,274.68",paid
+1039,Granite & Sons,info@granite.example,2026-12-11,2027-01-10,156.30,paid
+1040,Cobalt Foods,finance@cobalt.example,2026-12-12,2026-12-26,819.38,unpaid
+1041,Harbor Hotel,billing@harbor.example,2026-12-16,2026-12-29,249.35,unpaid
+1042,Bluefin Travel,accounts@bluefin.example,2026-12-17,2026-12-31,613.60,paid
+1043,Delta Print,hello@deltaprint.example,2026-12-18,2027-01-01,"4,418.24",unpaid
+1044,Cobalt Foods,finance@cobalt.example,2026-12-19,2027-01-18,"7,946.55",unpaid
+1045,Cobalt Foods,finance@cobalt.example,2026-12-23,2027-01-06,731.17,unpaid
+1046,Cobalt Foods,finance@cobalt.example,2026-12-24,2027-01-07,241.34,unpaid
+1047,Bluefin Travel,accounts@bluefin.example,2026-12-26,2027-01-09,"8,154.76",unpaid
+1048,Bluefin Travel,accounts@bluefin.example,2026-12-28,2027-01-11,"3,005.99",paid
